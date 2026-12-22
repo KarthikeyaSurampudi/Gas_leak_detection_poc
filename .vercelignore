@@ -1,0 +1,6 @@
+.venv-export
+.cache
+scripts/python
+tests/fixtures
+.env*
+!.env.example

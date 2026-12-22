@@ -1,0 +1,1768 @@
+{
+  "slug": "yemen-y-1",
+  "title": "Yemen – oil & gas site Y_1",
+  "blurb": "A leak appears in early January 2024, continues intermittently for most of the year, then stops in December.",
+  "lat": 15.5637,
+  "lon": 45.798524,
+  "from": "2024-01-01",
+  "to": "2024-12-31",
+  "source": "MARS-S2L test split (UNEP-IMEO, CC BY-NC-SA 4.0), MARS-S2L model run with onnxruntime",
+  "modelVersion": "MARSS2L_20250326-onnx17",
+  "scenes": [
+    {
+      "sceneId": "S2B_MSIL1C_20240102T072319_N0510_R006_T38PNC_20240102T080912",
+      "datetime": "2024-01-02T07:23:19.000Z",
+      "spacecraft": "S2B",
+      "sza": 44.0994821364053,
+      "vza": 5.25105185495631,
+      "cloudPct": 0,
+      "referenceId": "S2B_MSIL1C_20231223T072319_N0510_R006_T38PNC_20231223T075431",
+      "referenceDatetime": "2023-12-23T07:23:19Z",
+      "wind": {
+        "u": -1.1281806869680735,
+        "v": -0.5784765650619252,
+        "speed": 1.2678433652362575,
+        "direction": 62.85344011222048,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2A_MSIL1C_20240107T072301_N0510_R006_T38PNC_20240107T080811",
+      "datetime": "2024-01-07T07:23:01.000Z",
+      "spacecraft": "S2A",
+      "sza": 43.9247452754352,
+      "vza": 5.32380515923044,
+      "cloudPct": 0,
+      "referenceId": "S2A_MSIL1C_20231228T072321_N0510_R006_T38PNC_20231228T080812",
+      "referenceDatetime": "2023-12-28T07:23:21Z",
+      "wind": {
+        "u": -1.522403652765912,
+        "v": -1.1446243339017994,
+        "speed": 1.9046988601128338,
+        "direction": 53.06220060330838,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2B_MSIL1C_20240211T072029_N0510_R006_T38PNC_20240211T091022",
+      "datetime": "2024-02-11T07:20:29.000Z",
+      "spacecraft": "S2B",
+      "sza": 38.3005111338137,
+      "vza": 5.30002150798413,
+      "cloudPct": 0,
+      "referenceId": "S2A_MSIL1C_20240216T072001_N0510_R006_T38PNC_20240216T091339",
+      "referenceDatetime": "2024-02-16T07:20:01Z",
+      "wind": {
+        "u": 1.2495461424866032,
+        "v": -1.828501054912402,
+        "speed": 2.2146741679124986,
+        "direction": 325.6523983776102,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2A_MSIL1C_20240216T072001_N0510_R006_T38PNC_20240216T091339",
+      "datetime": "2024-02-16T07:20:01.000Z",
+      "spacecraft": "S2A",
+      "sza": 37.0024741392609,
+      "vza": 5.35065358169207,
+      "cloudPct": 0,
+      "referenceId": "S2B_MSIL1C_20240211T072029_N0510_R006_T38PNC_20240211T091022",
+      "referenceDatetime": "2024-02-11T07:20:29Z",
+      "wind": {
+        "u": -0.2475913325781101,
+        "v": 2.8325586025097165,
+        "speed": 2.8433588772118794,
+        "direction": 175.00452537353613,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2B_MSIL1C_20240221T071929_N0510_R006_T38PNC_20240221T090733",
+      "datetime": "2024-02-21T07:19:29.000Z",
+      "spacecraft": "S2B",
+      "sza": 35.6048390219424,
+      "vza": 5.28981009611973,
+      "cloudPct": 0,
+      "referenceId": "S2A_MSIL1C_20240226T071851_N0510_R006_T38PNC_20240226T091145",
+      "referenceDatetime": "2024-02-26T07:18:51Z",
+      "wind": {
+        "u": 0.4301685805531007,
+        "v": -1.4844639236750032,
+        "speed": 1.5455349068809978,
+        "direction": 343.83944664502326,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2A_MSIL1C_20240226T071851_N0510_R006_T38PNC_20240226T091145",
+      "datetime": "2024-02-26T07:18:51.000Z",
+      "spacecraft": "S2A",
+      "sza": 34.1522819039014,
+      "vza": 5.32707960633731,
+      "cloudPct": 0,
+      "referenceId": "S2B_MSIL1C_20240221T071929_N0510_R006_T38PNC_20240221T090733",
+      "referenceDatetime": "2024-02-21T07:19:29Z",
+      "wind": {
+        "u": -1.0056623602281702,
+        "v": -3.958778325323968,
+        "speed": 4.084517427045028,
+        "direction": 14.253545086522934,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2B_MSIL1C_20240302T071819_N0510_R006_T38PNC_20240302T090849",
+      "datetime": "2024-03-02T07:18:19.000Z",
+      "spacecraft": "S2B",
+      "sza": 32.6540389518733,
+      "vza": 5.36520255226134,
+      "cloudPct": 0,
+      "referenceId": "S2A_MSIL1C_20240226T071851_N0510_R006_T38PNC_20240226T091145",
+      "referenceDatetime": "2024-02-26T07:18:51Z",
+      "wind": {
+        "u": -0.5758389973647388,
+        "v": -1.0606242209004166,
+        "speed": 1.206861337870529,
+        "direction": 28.498624490546774,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2A_MSIL1C_20240307T071741_N0510_R006_T38PNC_20240307T091141",
+      "datetime": "2024-03-07T07:17:41.000Z",
+      "spacecraft": "S2A",
+      "sza": 31.1135389164694,
+      "vza": 5.25449546170465,
+      "cloudPct": 0,
+      "referenceId": "S2B_MSIL1C_20240302T071819_N0510_R006_T38PNC_20240302T090849",
+      "referenceDatetime": "2024-03-02T07:18:19Z",
+      "wind": {
+        "u": 1.623089420046052,
+        "v": -0.8976417122142832,
+        "speed": 1.8547721986735781,
+        "direction": 298.94457430063574,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2B_MSIL1C_20240312T071659_N0510_R006_T38PNC_20240312T091914",
+      "datetime": "2024-03-12T07:16:59.000Z",
+      "spacecraft": "S2B",
+      "sza": 29.591073395136,
+      "vza": 5.39714056257928,
+      "cloudPct": 0,
+      "referenceId": "S2A_MSIL1C_20240307T071741_N0510_R006_T38PNC_20240307T091141",
+      "referenceDatetime": "2024-03-07T07:17:41Z",
+      "wind": {
+        "u": -0.1502735805817407,
+        "v": 2.04938359035972,
+        "speed": 2.0548857022853007,
+        "direction": 175.80622180123953,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2A_MSIL1C_20240317T071631_N0510_R006_T38PNC_20240317T091238",
+      "datetime": "2024-03-17T07:16:31.000Z",
+      "spacecraft": "S2A",
+      "sza": 28.0624805068426,
+      "vza": 5.27260764172017,
+      "cloudPct": 0,
+      "referenceId": "S2A_MSIL1C_20240307T071741_N0510_R006_T38PNC_20240307T091141",
+      "referenceDatetime": "2024-03-07T07:17:41Z",
+      "wind": {
+        "u": -3.182095923873834,
+        "v": 3.4187306491796963,
+        "speed": 4.670487524913764,
+        "direction": 137.05313186001865,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2B_MSIL1C_20240322T071619_N0510_R006_T38PNC_20240322T091622",
+      "datetime": "2024-03-22T07:16:19.000Z",
+      "spacecraft": "S2B",
+      "sza": 26.5877509639166,
+      "vza": 5.28812569893321,
+      "cloudPct": 0,
+      "referenceId": "S2A_MSIL1C_20240317T071631_N0510_R006_T38PNC_20240317T091238",
+      "referenceDatetime": "2024-03-17T07:16:31Z",
+      "wind": {
+        "u": 0.8338209651472606,
+        "v": 2.352577079239549,
+        "speed": 2.4959720182090175,
+        "direction": 199.5157903055784,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2A_MSIL1C_20240406T071621_N0510_R006_T38PNC_20240406T091139",
+      "datetime": "2024-04-06T07:16:21.000Z",
+      "spacecraft": "S2A",
+      "sza": 22.6808582985678,
+      "vza": 5.38540271413875,
+      "cloudPct": 0,
+      "referenceId": "S2A_MSIL1C_20240307T071741_N0510_R006_T38PNC_20240307T091141",
+      "referenceDatetime": "2024-03-07T07:17:41Z",
+      "wind": {
+        "u": -1.2449054074622377,
+        "v": 1.3704553924869574,
+        "speed": 1.8514689995582698,
+        "direction": 137.74836503510096,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2B_MSIL1C_20240411T071619_N0510_R006_T38PNC_20240411T090629",
+      "datetime": "2024-04-11T07:16:19.000Z",
+      "spacecraft": "S2B",
+      "sza": 21.622910567527,
+      "vza": 5.2713760575476,
+      "cloudPct": 0,
+      "referenceId": "S2A_MSIL1C_20240406T071621_N0510_R006_T38PNC_20240406T091139",
+      "referenceDatetime": "2024-04-06T07:16:21Z",
+      "wind": {
+        "u": 1.0674941303758227,
+        "v": -0.8988950640550571,
+        "speed": 1.3955486571844706,
+        "direction": 310.09942019222433,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2A_MSIL1C_20240416T071621_N0510_R006_T38PNC_20240416T091845",
+      "datetime": "2024-04-16T07:16:21.000Z",
+      "spacecraft": "S2A",
+      "sza": 20.399900436401367,
+      "vza": 2.5977299213409424,
+      "cloudPct": 9.5,
+      "referenceId": "S2B_MSIL1C_20240312T071659_N0510_R006_T38PNC_20240312T091914",
+      "referenceDatetime": "2024-03-12T07:16:59Z",
+      "wind": {
+        "u": 1.59632032312044,
+        "v": 0.6064836653061987,
+        "speed": 1.7076478004233155,
+        "direction": 249.19691177583985,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584620, 0, -10, 1721840],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 0.9044,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2B_MSIL1C_20240421T071619_N0510_R006_T38PNC_20240421T090920",
+      "datetime": "2024-04-21T07:16:19.000Z",
+      "spacecraft": "S2B",
+      "sza": 19.712900161743164,
+      "vza": 2.7260799407958984,
+      "cloudPct": 0,
+      "referenceId": "S2B_MSIL1C_20240401T071619_N0510_R006_T38PNC_20240401T091642",
+      "referenceDatetime": "2024-04-01T07:16:19Z",
+      "wind": {
+        "u": -0.7565673873875223,
+        "v": 1.3748371551147056,
+        "speed": 1.5692582371114951,
+        "direction": 151.17618710735417,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584620, 0, -10, 1721840],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 0.99985,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2A_MSIL1C_20240426T071621_N0510_R006_T38PNC_20240426T091756",
+      "datetime": "2024-04-26T07:16:21.000Z",
+      "spacecraft": "S2A",
+      "sza": 19.4918688318907,
+      "vza": 5.24668091670223,
+      "cloudPct": 0,
+      "referenceId": "S2B_MSIL1C_20240411T071619_N0510_R006_T38PNC_20240411T090629",
+      "referenceDatetime": "2024-04-11T07:16:19Z",
+      "wind": {
+        "u": -0.3797264774295042,
+        "v": 2.043483775834749,
+        "speed": 2.078465332826329,
+        "direction": 169.47318940690627,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2A_MSIL1C_20240506T071621_N0510_R006_T38PNC_20240506T091905",
+      "datetime": "2024-05-06T07:16:21.000Z",
+      "spacecraft": "S2A",
+      "sza": 18.9862250435699,
+      "vza": 5.26142555221672,
+      "cloudPct": 0,
+      "referenceId": "S2B_MSIL1C_20240411T071619_N0510_R006_T38PNC_20240411T090629",
+      "referenceDatetime": "2024-04-11T07:16:19Z",
+      "wind": {
+        "u": -0.7336021096915561,
+        "v": 1.1925696219860846,
+        "speed": 1.400140835283342,
+        "direction": 148.40249612766195,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2A_MSIL1C_20240516T071621_N0510_R006_T38PNC_20240516T094818",
+      "datetime": "2024-05-16T07:16:21.000Z",
+      "spacecraft": "S2A",
+      "sza": 19.0994593009232,
+      "vza": 5.28738634566119,
+      "cloudPct": 0,
+      "referenceId": "S2A_MSIL1C_20240426T071621_N0510_R006_T38PNC_20240426T091756",
+      "referenceDatetime": "2024-04-26T07:16:21Z",
+      "wind": {
+        "u": 0.0812690516489787,
+        "v": -0.7375918697818993,
+        "speed": 0.7420555404579111,
+        "direction": 353.71242124867655,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2A_MSIL1C_20240526T071621_N0510_R006_T38PNC_20240526T092007",
+      "datetime": "2024-05-26T07:16:21.000Z",
+      "spacecraft": "S2A",
+      "sza": 19.6160923634115,
+      "vza": 5.35749440927022,
+      "cloudPct": 0,
+      "referenceId": "S2A_MSIL1C_20240516T071621_N0510_R006_T38PNC_20240516T094818",
+      "referenceDatetime": "2024-05-16T07:16:21Z",
+      "wind": {
+        "u": -1.5112082964730922,
+        "v": 1.1306334483978768,
+        "speed": 1.8873480097653375,
+        "direction": 126.80255732237208,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2A_MSIL1C_20240605T071621_N0510_R006_T38PNC_20240605T094826",
+      "datetime": "2024-06-05T07:16:21.000Z",
+      "spacecraft": "S2A",
+      "sza": 20.2776542604131,
+      "vza": 5.23899557858972,
+      "cloudPct": 0,
+      "referenceId": "S2B_MSIL1C_20240531T071619_N0510_R006_T38PNC_20240531T090542",
+      "referenceDatetime": "2024-05-31T07:16:19Z",
+      "wind": {
+        "u": -2.978252891818773,
+        "v": -3.362390905034958,
+        "speed": 4.491732726452976,
+        "direction": 41.53306206326181,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2B_MSIL1C_20240610T071619_N0510_R006_T38PNC_20240610T090956",
+      "datetime": "2024-06-10T07:16:19.000Z",
+      "spacecraft": "S2B",
+      "sza": 20.6248944323602,
+      "vza": 5.25323144375036,
+      "cloudPct": 0,
+      "referenceId": "S2B_MSIL1C_20240531T071619_N0510_R006_T38PNC_20240531T090542",
+      "referenceDatetime": "2024-05-31T07:16:19Z",
+      "wind": {
+        "u": 1.3404115832666552,
+        "v": -0.1979783242971352,
+        "speed": 1.354953367997188,
+        "direction": 278.4018223285463,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2B_MSIL1C_20240630T071619_N0510_R006_T38PNC_20240630T090935",
+      "datetime": "2024-06-30T07:16:19.000Z",
+      "spacecraft": "S2B",
+      "sza": 21.5740106408498,
+      "vza": 5.26572798717284,
+      "cloudPct": 0,
+      "referenceId": "S2B_MSIL1C_20240610T071619_N0510_R006_T38PNC_20240610T090956",
+      "referenceDatetime": "2024-06-10T07:16:19Z",
+      "wind": {
+        "u": 1.103337043964839,
+        "v": -3.1936953288660166,
+        "speed": 3.3789114350935097,
+        "direction": 340.9413262154808,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2A_MSIL1C_20240705T071621_N0510_R006_T38PNC_20240705T091907",
+      "datetime": "2024-07-05T07:16:21.000Z",
+      "spacecraft": "S2A",
+      "sza": 21.6719531950874,
+      "vza": 5.31262323439777,
+      "cloudPct": 0,
+      "referenceId": "S2B_MSIL1C_20240710T071619_N0510_R006_T38PNC_20240710T094850",
+      "referenceDatetime": "2024-07-10T07:16:19Z",
+      "wind": {
+        "u": 1.99666108540791,
+        "v": -4.695225598592788,
+        "speed": 5.102136700605278,
+        "direction": 336.96220709693154,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2B_MSIL1C_20240710T071619_N0510_R006_T38PNC_20240710T094850",
+      "datetime": "2024-07-10T07:16:19.000Z",
+      "spacecraft": "S2B",
+      "sza": 21.7131005843866,
+      "vza": 5.32028888308246,
+      "cloudPct": 0,
+      "referenceId": "S2B_MSIL1C_20240630T071619_N0510_R006_T38PNC_20240630T090935",
+      "referenceDatetime": "2024-06-30T07:16:19Z",
+      "wind": {
+        "u": -0.4039897762320091,
+        "v": -2.9646157060807186,
+        "speed": 2.9920150440865876,
+        "direction": 7.759929168772146,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2B_MSIL1C_20240720T071619_N0510_R006_T38PNC_20240720T090624",
+      "datetime": "2024-07-20T07:16:19.000Z",
+      "spacecraft": "S2B",
+      "sza": 21.6160497418112,
+      "vza": 5.28540913487716,
+      "cloudPct": 0,
+      "referenceId": "S2A_MSIL1C_20240705T071621_N0510_R006_T38PNC_20240705T091907",
+      "referenceDatetime": "2024-07-05T07:16:21Z",
+      "wind": {
+        "u": 1.5203370845258353,
+        "v": 0.4523570078841393,
+        "speed": 1.5862067056870008,
+        "direction": 253.4302944373913,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2A_MSIL1C_20240725T071621_N0511_R006_T38PNC_20240725T110057",
+      "datetime": "2024-07-25T07:16:21.000Z",
+      "spacecraft": "S2A",
+      "sza": 21.5133340961376,
+      "vza": 5.3463068944919,
+      "cloudPct": 0,
+      "referenceId": "S2A_MSIL1C_20240705T071621_N0510_R006_T38PNC_20240705T091907",
+      "referenceDatetime": "2024-07-05T07:16:21Z",
+      "wind": {
+        "u": 3.28679752421247,
+        "v": -4.450567875219575,
+        "speed": 5.53268401204205,
+        "direction": 323.553689487303,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2B_MSIL1C_20240730T071619_N0511_R006_T38PNC_20240730T090805",
+      "datetime": "2024-07-30T07:16:19.000Z",
+      "spacecraft": "S2B",
+      "sza": 21.3912857415781,
+      "vza": 5.36181955992951,
+      "cloudPct": 0.8,
+      "referenceId": "S2A_MSIL1C_20240705T071621_N0510_R006_T38PNC_20240705T091907",
+      "referenceDatetime": "2024-07-05T07:16:21Z",
+      "wind": {
+        "u": 1.92180600175195,
+        "v": -4.902671822677924,
+        "speed": 5.265883525985919,
+        "direction": 338.5952394753028,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 0.992225,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2B_MSIL1C_20240809T071619_N0511_R006_T38PNC_20240809T095338",
+      "datetime": "2024-08-09T07:16:19.000Z",
+      "spacecraft": "S2B",
+      "sza": 21.1461622915248,
+      "vza": 5.27395288673771,
+      "cloudPct": 0,
+      "referenceId": "S2A_MSIL1C_20240913T071621_N0511_R006_T38PNC_20240913T094935",
+      "referenceDatetime": "2024-09-13T07:16:21Z",
+      "wind": {
+        "u": 0.5921383648484508,
+        "v": -3.6013031254311163,
+        "speed": 3.649659168246444,
+        "direction": 350.66278119846345,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 0.999825,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2B_MSIL1C_20240819T071619_N0511_R006_T38PNC_20240819T110133",
+      "datetime": "2024-08-19T07:16:19.000Z",
+      "spacecraft": "S2B",
+      "sza": 21.0861615354029,
+      "vza": 5.32448059177573,
+      "cloudPct": 0,
+      "referenceId": "S2A_MSIL1C_20240725T071621_N0511_R006_T38PNC_20240725T110057",
+      "referenceDatetime": "2024-07-25T07:16:21Z",
+      "wind": {
+        "u": 3.237491951989349,
+        "v": -1.1796565214467891,
+        "speed": 3.4457138081662766,
+        "direction": 290.02040382804955,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2A_MSIL1C_20240824T071621_N0511_R006_T38PNC_20240824T110124",
+      "datetime": "2024-08-24T07:16:21.000Z",
+      "spacecraft": "S2A",
+      "sza": 21.1895116130073,
+      "vza": 5.44587569922817,
+      "cloudPct": 2.2,
+      "referenceId": "S2B_MSIL1C_20240730T071619_N0511_R006_T38PNC_20240730T090805",
+      "referenceDatetime": "2024-07-30T07:16:19Z",
+      "wind": {
+        "u": 0.5719703263137011,
+        "v": 1.114960995722666,
+        "speed": 1.2531113582464573,
+        "direction": 207.15763384628033,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 0.97905,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2B_MSIL1C_20240829T071619_N0511_R006_T38PNC_20240829T095351",
+      "datetime": "2024-08-29T07:16:19.000Z",
+      "spacecraft": "S2B",
+      "sza": 21.3721823650206,
+      "vza": 5.26931861801629,
+      "cloudPct": 0,
+      "referenceId": "S2B_MSIL1C_20240730T071619_N0511_R006_T38PNC_20240730T090805",
+      "referenceDatetime": "2024-07-30T07:16:19Z",
+      "wind": {
+        "u": 2.5382915108604958,
+        "v": -1.1457245831279486,
+        "speed": 2.784889336129924,
+        "direction": 294.29328750985417,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2A_MSIL1C_20240903T071621_N0511_R006_T38PNC_20240903T094948",
+      "datetime": "2024-09-03T07:16:21.000Z",
+      "spacecraft": "S2A",
+      "sza": 21.7126728499031,
+      "vza": 5.3202485485598,
+      "cloudPct": 0,
+      "referenceId": "S2A_MSIL1C_20240913T071621_N0511_R006_T38PNC_20240913T094935",
+      "referenceDatetime": "2024-09-13T07:16:21Z",
+      "wind": {
+        "u": -0.9041992889356408,
+        "v": -3.594605653707335,
+        "speed": 3.7065841633202465,
+        "direction": 14.119441136627302,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2B_MSIL1C_20240908T071619_N0511_R006_T38PNC_20240908T110435",
+      "datetime": "2024-09-08T07:16:19.000Z",
+      "spacecraft": "S2B",
+      "sza": 22.1773248389422,
+      "vza": 5.23699289068103,
+      "cloudPct": 0,
+      "referenceId": "S2A_MSIL1C_20240913T071621_N0511_R006_T38PNC_20240913T094935",
+      "referenceDatetime": "2024-09-13T07:16:21Z",
+      "wind": {
+        "u": -1.8633753171949865,
+        "v": -2.9127925928485885,
+        "speed": 3.457821317200344,
+        "direction": 32.607911313707916,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2A_MSIL1C_20240913T071621_N0511_R006_T38PNC_20240913T094935",
+      "datetime": "2024-09-13T07:16:21.000Z",
+      "spacecraft": "S2A",
+      "sza": 22.813051975373,
+      "vza": 5.35875163641643,
+      "cloudPct": 0,
+      "referenceId": "S2B_MSIL1C_20240908T071619_N0511_R006_T38PNC_20240908T110435",
+      "referenceDatetime": "2024-09-08T07:16:19Z",
+      "wind": {
+        "u": 0.7999023344034178,
+        "v": 1.294859331735448,
+        "speed": 1.5220067127205479,
+        "direction": 211.70579436256406,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2B_MSIL1C_20240918T071619_N0511_R006_T38PNC_20240918T095439",
+      "datetime": "2024-09-18T07:16:19.000Z",
+      "spacecraft": "S2B",
+      "sza": 23.5840229802354,
+      "vza": 5.36947997393863,
+      "cloudPct": 0,
+      "referenceId": "S2A_MSIL1C_20240913T071621_N0511_R006_T38PNC_20240913T094935",
+      "referenceDatetime": "2024-09-13T07:16:21Z",
+      "wind": {
+        "u": -1.5613871740034315,
+        "v": -0.545088001772843,
+        "speed": 1.6537989106354898,
+        "direction": 70.75565222928566,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2A_MSIL1C_20240923T071621_N0511_R006_T38PNC_20240923T091136",
+      "datetime": "2024-09-23T07:16:21.000Z",
+      "spacecraft": "S2A",
+      "sza": 24.4739333157208,
+      "vza": 5.26082584757414,
+      "cloudPct": 0,
+      "referenceId": "S2A_MSIL1C_20240913T071621_N0511_R006_T38PNC_20240913T094935",
+      "referenceDatetime": "2024-09-13T07:16:21Z",
+      "wind": {
+        "u": -1.786285642318129,
+        "v": -3.257964822892497,
+        "speed": 3.715528385459709,
+        "direction": 28.73519506564537,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2B_MSIL1C_20240928T071619_N0511_R006_T38PNC_20240928T091745",
+      "datetime": "2024-09-28T07:16:19.000Z",
+      "spacecraft": "S2B",
+      "sza": 25.5158104314424,
+      "vza": 5.25990271928051,
+      "cloudPct": 0,
+      "referenceId": "S2B_MSIL1C_20240630T071619_N0510_R006_T38PNC_20240630T090935",
+      "referenceDatetime": "2024-06-30T07:16:19Z",
+      "wind": {
+        "u": -1.3024496987388654,
+        "v": -2.895197991927412,
+        "speed": 3.1746726807980505,
+        "direction": 24.22133655160627,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2A_MSIL1C_20241003T071731_N0511_R006_T38PNC_20241003T091328",
+      "datetime": "2024-10-03T07:17:31.000Z",
+      "spacecraft": "S2A",
+      "sza": 26.6642012766733,
+      "vza": 5.27718130595791,
+      "cloudPct": 0,
+      "referenceId": "S2B_MSIL1C_20240918T071619_N0511_R006_T38PNC_20240918T095439",
+      "referenceDatetime": "2024-09-18T07:16:19Z",
+      "wind": {
+        "u": -0.7371519808682206,
+        "v": -2.944067447822597,
+        "speed": 3.03495077064301,
+        "direction": 14.057033151600763,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2B_MSIL1C_20241008T071719_N0511_R006_T38PNC_20241008T092141",
+      "datetime": "2024-10-08T07:17:19.000Z",
+      "spacecraft": "S2B",
+      "sza": 27.9147049337008,
+      "vza": 5.29417885699855,
+      "cloudPct": 0,
+      "referenceId": "S2A_MSIL1C_20241003T071731_N0511_R006_T38PNC_20241003T091328",
+      "referenceDatetime": "2024-10-03T07:17:31Z",
+      "wind": {
+        "u": -2.225786335113636,
+        "v": -0.8555039881181131,
+        "speed": 2.384535989089825,
+        "direction": 68.9752200253194,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2A_MSIL1C_20241013T071831_N0511_R006_T38PNC_20241013T091337",
+      "datetime": "2024-10-13T07:18:31.000Z",
+      "spacecraft": "S2A",
+      "sza": 29.2320439928202,
+      "vza": 5.35466033006199,
+      "cloudPct": 0,
+      "referenceId": "S2A_MSIL1C_20241003T071731_N0511_R006_T38PNC_20241003T091328",
+      "referenceDatetime": "2024-10-03T07:17:31Z",
+      "wind": {
+        "u": -3.528128023306297,
+        "v": 0.3749596605403545,
+        "speed": 3.547996913171112,
+        "direction": 96.06646498239013,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2B_MSIL1C_20241018T071819_N0511_R006_T38PNC_20241018T090638",
+      "datetime": "2024-10-18T07:18:19.000Z",
+      "spacecraft": "S2B",
+      "sza": 30.5925027240869,
+      "vza": 5.24696287117501,
+      "cloudPct": 0,
+      "referenceId": "S2B_MSIL1C_20241008T071719_N0511_R006_T38PNC_20241008T092141",
+      "referenceDatetime": "2024-10-08T07:17:19Z",
+      "wind": {
+        "u": -0.358834681819923,
+        "v": -1.6235442325489984,
+        "speed": 1.6627261361751433,
+        "direction": 12.463114465263459,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2A_MSIL1C_20241023T071951_N0511_R006_T38PNC_20241023T091824",
+      "datetime": "2024-10-23T07:19:51.000Z",
+      "spacecraft": "S2A",
+      "sza": 31.9884966458183,
+      "vza": 5.30530794761733,
+      "cloudPct": 0,
+      "referenceId": "S2B_MSIL1C_20241028T071919_N0511_R006_T38PNC_20241028T090542",
+      "referenceDatetime": "2024-10-28T07:19:19Z",
+      "wind": {
+        "u": -4.0493238870224,
+        "v": 0.7387698123044076,
+        "speed": 4.116163842412312,
+        "direction": 100.3394830199992,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2B_MSIL1C_20241028T071919_N0511_R006_T38PNC_20241028T090542",
+      "datetime": "2024-10-28T07:19:19.000Z",
+      "spacecraft": "S2B",
+      "sza": 33.388623133616,
+      "vza": 5.23892070078644,
+      "cloudPct": 0,
+      "referenceId": "S2A_MSIL1C_20240913T071621_N0511_R006_T38PNC_20240913T094935",
+      "referenceDatetime": "2024-09-13T07:16:21Z",
+      "wind": {
+        "u": -3.3398429850005664,
+        "v": -2.156624209754923,
+        "speed": 3.975623114249959,
+        "direction": 57.148608747919866,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2A_MSIL1C_20241102T072041_N0511_R006_T38PNC_20241102T104116",
+      "datetime": "2024-11-02T07:20:41.000Z",
+      "spacecraft": "S2A",
+      "sza": 34.7801791565142,
+      "vza": 5.30037513950429,
+      "cloudPct": 0,
+      "referenceId": "S2B_MSIL1C_20241018T071819_N0511_R006_T38PNC_20241018T090638",
+      "referenceDatetime": "2024-10-18T07:18:19Z",
+      "wind": {
+        "u": -2.652082169721144,
+        "v": 0.6302909294544154,
+        "speed": 2.725950566445643,
+        "direction": 103.36883628198723,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2B_MSIL1C_20241107T072009_N0511_R006_T38PNC_20241107T090607",
+      "datetime": "2024-11-07T07:20:09.000Z",
+      "spacecraft": "S2B",
+      "sza": 36.1451089925883,
+      "vza": 5.44726814919141,
+      "cloudPct": 0,
+      "referenceId": "S2B_MSIL1C_20241018T071819_N0511_R006_T38PNC_20241018T090638",
+      "referenceDatetime": "2024-10-18T07:18:19Z",
+      "wind": {
+        "u": -2.2842885880329065,
+        "v": -1.4175641688433878,
+        "speed": 2.688394042212937,
+        "direction": 58.17744482157747,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2A_MSIL1C_20241112T072141_N0511_R006_T38PNC_20241112T091842",
+      "datetime": "2024-11-12T07:21:41.000Z",
+      "spacecraft": "S2A",
+      "sza": 37.4327292845007,
+      "vza": 5.3162729984131,
+      "cloudPct": 0,
+      "referenceId": "S2B_MSIL1C_20241107T072009_N0511_R006_T38PNC_20241107T090607",
+      "referenceDatetime": "2024-11-07T07:20:09Z",
+      "wind": {
+        "u": -1.990164246425562,
+        "v": -0.3233731079837318,
+        "speed": 2.0162648374451417,
+        "direction": 80.77091545084795,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2B_MSIL1C_20241117T072109_N0511_R006_T38PNC_20241117T090533",
+      "datetime": "2024-11-17T07:21:09.000Z",
+      "spacecraft": "S2B",
+      "sza": 38.6585323290788,
+      "vza": 5.32817289730534,
+      "cloudPct": 0,
+      "referenceId": "S2B_MSIL1C_20241107T072009_N0511_R006_T38PNC_20241107T090607",
+      "referenceDatetime": "2024-11-07T07:20:09Z",
+      "wind": {
+        "u": -1.3777630270154968,
+        "v": -0.9939976757245164,
+        "speed": 1.6989003319667242,
+        "direction": 54.191147334193204,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2A_MSIL1C_20241122T072221_N0511_R006_T38PNC_20241122T091837",
+      "datetime": "2024-11-22T07:22:21.000Z",
+      "spacecraft": "S2A",
+      "sza": 39.7912274053746,
+      "vza": 5.33622671216109,
+      "cloudPct": 47.4,
+      "referenceId": "S2B_MSIL1C_20241107T072009_N0511_R006_T38PNC_20241107T090607",
+      "referenceDatetime": "2024-11-07T07:20:09Z",
+      "wind": {
+        "u": -1.4273120441730924,
+        "v": -1.4428128159900906,
+        "speed": 2.029514349155193,
+        "direction": 44.69056392568888,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 0.5243,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2B_MSIL1C_20241127T072149_N0511_R006_T38PNC_20241127T090618",
+      "datetime": "2024-11-27T07:21:49.000Z",
+      "spacecraft": "S2B",
+      "sza": 40.8183191497527,
+      "vza": 5.2380983820569,
+      "cloudPct": 0,
+      "referenceId": "S2B_MSIL1C_20241117T072109_N0511_R006_T38PNC_20241117T090533",
+      "referenceDatetime": "2024-11-17T07:21:09Z",
+      "wind": {
+        "u": -0.3617718292421142,
+        "v": 0.2100310257587379,
+        "speed": 0.41832031771652334,
+        "direction": 120.13782783489694,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2A_MSIL1C_20241202T072251_N0511_R006_T38PNC_20241202T091650",
+      "datetime": "2024-12-02T07:22:51.000Z",
+      "spacecraft": "S2A",
+      "sza": 41.733037122882,
+      "vza": 5.24584509836826,
+      "cloudPct": 0,
+      "referenceId": "S2B_MSIL1C_20241127T072149_N0511_R006_T38PNC_20241127T090618",
+      "referenceDatetime": "2024-11-27T07:21:49Z",
+      "wind": {
+        "u": -1.0733358509509974,
+        "v": -0.5618607270859494,
+        "speed": 1.2115020947477777,
+        "direction": 62.369224283488506,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2B_MSIL1C_20241207T072209_N0511_R006_T38PNC_20241207T090114",
+      "datetime": "2024-12-07T07:22:09.000Z",
+      "spacecraft": "S2B",
+      "sza": 42.512071373052,
+      "vza": 5.29068637584719,
+      "cloudPct": 0,
+      "referenceId": "S2A_MSIL1C_20241202T072251_N0511_R006_T38PNC_20241202T091650",
+      "referenceDatetime": "2024-12-02T07:22:51Z",
+      "wind": {
+        "u": -2.0668285391028376,
+        "v": -2.8492784998694662,
+        "speed": 3.5199670708500053,
+        "direction": 35.95662946349643,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2A_MSIL1C_20241212T072311_N0511_R006_T38PNC_20241212T075659",
+      "datetime": "2024-12-12T07:23:11.000Z",
+      "spacecraft": "S2A",
+      "sza": 43.1464831822803,
+      "vza": 5.30815141057951,
+      "cloudPct": 0,
+      "referenceId": "S2B_MSIL1C_20241207T072209_N0511_R006_T38PNC_20241207T090114",
+      "referenceDatetime": "2024-12-07T07:22:09Z",
+      "wind": {
+        "u": -1.0315888479935773,
+        "v": -1.7015470200082012,
+        "speed": 1.989833614301333,
+        "direction": 31.226977848756462,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 0.9999,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2B_MSIL1C_20241217T072229_N0511_R006_T38PNC_20241217T090157",
+      "datetime": "2024-12-17T07:22:29.000Z",
+      "spacecraft": "S2B",
+      "sza": 43.6283837325921,
+      "vza": 5.28781169664193,
+      "cloudPct": 0,
+      "referenceId": "S2A_MSIL1C_20241202T072251_N0511_R006_T38PNC_20241202T091650",
+      "referenceDatetime": "2024-12-02T07:22:51Z",
+      "wind": {
+        "u": -1.322999584890123,
+        "v": -1.9903379267329877,
+        "speed": 2.3899315814916555,
+        "direction": 33.6124248356075,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2A_MSIL1C_20241222T072321_N0511_R006_T38PNC_20241222T081713",
+      "datetime": "2024-12-22T07:23:21.000Z",
+      "spacecraft": "S2A",
+      "sza": 43.9533065643128,
+      "vza": 5.32536581130066,
+      "cloudPct": 0,
+      "referenceId": "S2B_MSIL1C_20241207T072209_N0511_R006_T38PNC_20241207T090114",
+      "referenceDatetime": "2024-12-07T07:22:09Z",
+      "wind": {
+        "u": -1.4808247878470495,
+        "v": -0.9712443361129814,
+        "speed": 1.7709199904947162,
+        "direction": 56.739906073693305,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    },
+    {
+      "sceneId": "S2B_MSIL1C_20241227T072229_N0511_R006_T38PNC_20241227T090233",
+      "datetime": "2024-12-27T07:22:29.000Z",
+      "spacecraft": "S2B",
+      "sza": 44.1102537577898,
+      "vza": 5.29319695361249,
+      "cloudPct": 0,
+      "referenceId": "S2A_MSIL1C_20241222T072321_N0511_R006_T38PNC_20241222T081713",
+      "referenceDatetime": "2024-12-22T07:23:21Z",
+      "wind": {
+        "u": -1.1241251310923648,
+        "v": 0.7897009566692328,
+        "speed": 1.3737848853869836,
+        "direction": 125.08814534923886,
+        "source": "marss2l-dataset"
+      },
+      "grid": {
+        "crs": "EPSG:32638",
+        "transform": [10, 0, 584630, 0, -10, 1721830],
+        "width": 200,
+        "height": 200
+      },
+      "site": { "lat": 15.5637, "lon": 45.798524 },
+      "validFraction": 1,
+      "modelVersion": "MARSS2L_20250326-onnx17"
+    }
+  ],
+  "catalog": [
+    {
+      "source": "EMIT",
+      "datetime": "2024-10-23T08:37:41Z",
+      "lat": 15.558680975609759,
+      "lon": 45.78869414634145,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [45.79397, 15.56392],
+            [45.79343, 15.56283],
+            [45.7918, 15.56283],
+            [45.7918, 15.56229],
+            [45.7853, 15.56229],
+            [45.7853, 15.56283],
+            [45.78367, 15.56283],
+            [45.78313, 15.56175],
+            [45.78258, 15.56175],
+            [45.78204, 15.56067],
+            [45.7815, 15.56067],
+            [45.7815, 15.55904],
+            [45.78096, 15.55904],
+            [45.78096, 15.55741],
+            [45.7815, 15.55741],
+            [45.7815, 15.55578],
+            [45.78258, 15.55524],
+            [45.78258, 15.55416],
+            [45.78313, 15.55416],
+            [45.78367, 15.55307],
+            [45.78801, 15.55307],
+            [45.78801, 15.55362],
+            [45.78855, 15.55362],
+            [45.78855, 15.5547],
+            [45.78909, 15.5547],
+            [45.78909, 15.55578],
+            [45.78963, 15.55578],
+            [45.78963, 15.55633],
+            [45.79072, 15.55633],
+            [45.79126, 15.55741],
+            [45.79234, 15.55741],
+            [45.79289, 15.5585],
+            [45.79451, 15.5585],
+            [45.79451, 15.55904],
+            [45.79722, 15.55904],
+            [45.79722, 15.55958],
+            [45.79777, 15.55958],
+            [45.79777, 15.56229],
+            [45.79668, 15.56283],
+            [45.79614, 15.56392],
+            [45.79397, 15.56392]
+          ]
+        ]
+      },
+      "url": "https://data.lpdaac.earthdatacloud.nasa.gov/lp-prod-public/EMITL2BCH4PLM.002/EMIT_L2B_CH4PLM_002_20241023T083741_003699/EMIT_L2B_CH4PLM_002_20241023T083741_003699.png"
+    },
+    {
+      "source": "CarbonMapper",
+      "datetime": "2024-10-23T08:37:41Z",
+      "lat": 15.563279905538863,
+      "lon": 45.79735626395717,
+      "rateKgH": 1767.9316674591698,
+      "uncertaintyKgH": 519.4206627583851,
+      "geometry": {
+        "bbox": null,
+        "type": "Point",
+        "coordinates": [45.79735626395717, 15.563279905538863]
+      },
+      "url": "https://catalog.carbonmapper.org/l3a-vis-ch4-mfa-v3/2024/10/23/emi20241023t083741p06026-B/emi20241023t083741p06026-B_l3a-vis-ch4-mfa-v3_plume.png?c=1114ef922761afa9bd92ddace44a89d77e894344c641&Expires=1796806398&Signature=Sr7Y9dznUhkianMyxNm1l1PR9AlLtn4HdyVNupc8L8BYx5e3iDrr8j2i0Krx~6ILkulToDOctpK0cPJyj9XkGjn4YBMgZG9SXWjZxdv0kt5D1N~HshL92P5nA9NmLkt2KvHsujLi9GL~sfJEMMzH3J3iTUKuGrL3Y4xk9jJO~jTnWctyAOSO2bfjo8HlPjPuD5tEizkbrBs9WFJYu93pACpGfVGB~PL50XMODVaKNkmMxwZEDe9zzcYyE-InWdyqhjjcxBC-RGnUss8jDd~dcPcZwUSvvBAou-KLbbqOQq0qrPmoFfmpwM1tOswhQQbHQeXSRtUmVgY1c2VxpitLfg__&Key-Pair-Id=K1ZO5DZQBTMNGZ"
+    },
+    {
+      "source": "CarbonMapper",
+      "datetime": "2024-12-18T10:26:12Z",
+      "lat": 15.564105443529044,
+      "lon": 45.79847380587296,
+      "rateKgH": 899.0164453544854,
+      "uncertaintyKgH": 205.2235285242448,
+      "geometry": {
+        "bbox": null,
+        "type": "Point",
+        "coordinates": [45.79847380587296, 15.564105443529044]
+      },
+      "url": "https://catalog.carbonmapper.org/l3a-vis-ch4-mfa-v3/2024/12/18/emi20241218t102612p07005-B/emi20241218t102612p07005-B_l3a-vis-ch4-mfa-v3_plume.png?c=11141ee6500368e5ad848d2451b19ece77b982d8c8e0&Expires=1796806398&Signature=e0vMm36NNDij0Dzx70VLvI5gDUC1BWazptAwJrQbMlusdVWDZt93HZwnSovSW1DAxhzyw8-sRPaEjzZA8UF6NuBI4ZLNd3XBso4Wt3Yg-tw6uzqVeDOZuvsweEEgZHgAV5YFivh5qUX4-t0Ff1rQKVMsoS259KKCmkrPruo2ggR1Zcfo63gS-5ZP0wJZlRaq17XACot5daIgrqcuR~8OFH9jqOv3hZ20A7OHQYDvYHIoPhHVebAJOPbXOoGjLGV0AZjHajJUVyoq1gcr74MehOwMKZHyEuBNsvmSSMr5j3RSORXvpBpjW1Puhugwr59bY-VKgSOHf-ZeucPkUgHW~Q__&Key-Pair-Id=K1ZO5DZQBTMNGZ"
+    },
+    {
+      "source": "IMEO",
+      "datetime": "2024-01-07T07:23:01.000Z",
+      "lat": 15.5637,
+      "lon": 45.798524,
+      "rateKgH": 1176.2292724673648,
+      "uncertaintyKgH": 346.6730212759963
+    },
+    {
+      "source": "IMEO",
+      "datetime": "2024-02-11T07:20:29.000Z",
+      "lat": 15.5637,
+      "lon": 45.798524,
+      "rateKgH": 3236.456602907891,
+      "uncertaintyKgH": 1006.8667348428002
+    },
+    {
+      "source": "IMEO",
+      "datetime": "2024-02-16T07:20:01.000Z",
+      "lat": 15.5637,
+      "lon": 45.798524,
+      "rateKgH": 2213.8134033893384,
+      "uncertaintyKgH": 750.6669015665238
+    },
+    {
+      "source": "IMEO",
+      "datetime": "2024-02-21T07:19:29.000Z",
+      "lat": 15.5637,
+      "lon": 45.798524,
+      "rateKgH": 885.5846953526482,
+      "uncertaintyKgH": 240.03999428854604
+    },
+    {
+      "source": "IMEO",
+      "datetime": "2024-02-26T07:18:51.000Z",
+      "lat": 15.5637,
+      "lon": 45.798524,
+      "rateKgH": 1156.934645067996,
+      "uncertaintyKgH": 442.1963782482193
+    },
+    {
+      "source": "IMEO",
+      "datetime": "2024-03-02T07:18:19.000Z",
+      "lat": 15.5637,
+      "lon": 45.798524,
+      "rateKgH": 1362.6549133010212,
+      "uncertaintyKgH": 323.701260773097
+    },
+    {
+      "source": "IMEO",
+      "datetime": "2024-03-07T07:17:41.000Z",
+      "lat": 15.5637,
+      "lon": 45.798524,
+      "rateKgH": 2275.775156215316,
+      "uncertaintyKgH": 659.6418399488076
+    },
+    {
+      "source": "IMEO",
+      "datetime": "2024-03-12T07:16:59.000Z",
+      "lat": 15.5637,
+      "lon": 45.798524,
+      "rateKgH": 2787.9440290278817,
+      "uncertaintyKgH": 842.5740350326801
+    },
+    {
+      "source": "IMEO",
+      "datetime": "2024-03-17T07:16:31.000Z",
+      "lat": 15.5637,
+      "lon": 45.798524,
+      "rateKgH": 3062.6760092050167,
+      "uncertaintyKgH": 1188.4885020237264
+    },
+    {
+      "source": "IMEO",
+      "datetime": "2024-03-22T07:16:19.000Z",
+      "lat": 15.5637,
+      "lon": 45.798524,
+      "rateKgH": 2370.3907638469564,
+      "uncertaintyKgH": 768.9028590905482
+    },
+    {
+      "source": "IMEO",
+      "datetime": "2024-04-06T07:16:21.000Z",
+      "lat": 15.5637,
+      "lon": 45.798524,
+      "rateKgH": 3805.6421250097446,
+      "uncertaintyKgH": 1097.501978224329
+    },
+    {
+      "source": "IMEO",
+      "datetime": "2024-04-11T07:16:19.000Z",
+      "lat": 15.5637,
+      "lon": 45.798524,
+      "rateKgH": 1680.5047121064592,
+      "uncertaintyKgH": 428.681057614157
+    },
+    {
+      "source": "IMEO",
+      "datetime": "2024-04-26T07:16:21.000Z",
+      "lat": 15.5637,
+      "lon": 45.798524,
+      "rateKgH": 807.4646134809157,
+      "uncertaintyKgH": 249.61869425351625
+    },
+    {
+      "source": "IMEO",
+      "datetime": "2024-05-06T07:16:21.000Z",
+      "lat": 15.5637,
+      "lon": 45.798524,
+      "rateKgH": 1372.201107686541,
+      "uncertaintyKgH": 351.84467439827824
+    },
+    {
+      "source": "IMEO",
+      "datetime": "2024-06-05T07:16:21.000Z",
+      "lat": 15.5637,
+      "lon": 45.798524,
+      "rateKgH": 2239.8849580613683,
+      "uncertaintyKgH": 866.7449317702414
+    },
+    {
+      "source": "IMEO",
+      "datetime": "2024-06-10T07:16:19.000Z",
+      "lat": 15.5637,
+      "lon": 45.798524,
+      "rateKgH": 1256.286652459386,
+      "uncertaintyKgH": 316.98138723376684
+    },
+    {
+      "source": "IMEO",
+      "datetime": "2024-08-09T07:16:19.000Z",
+      "lat": 15.5637,
+      "lon": 45.798524,
+      "rateKgH": 2175.1667364986893,
+      "uncertaintyKgH": 798.2128997694075
+    },
+    {
+      "source": "IMEO",
+      "datetime": "2024-09-03T07:16:21.000Z",
+      "lat": 15.5637,
+      "lon": 45.798524,
+      "rateKgH": 1733.327917393652,
+      "uncertaintyKgH": 640.4298936065125
+    },
+    {
+      "source": "IMEO",
+      "datetime": "2024-09-08T07:16:19.000Z",
+      "lat": 15.5637,
+      "lon": 45.798524,
+      "rateKgH": 1171.6355359498066,
+      "uncertaintyKgH": 427.8039328682083
+    },
+    {
+      "source": "IMEO",
+      "datetime": "2024-09-13T07:16:21.000Z",
+      "lat": 15.5637,
+      "lon": 45.798524,
+      "rateKgH": 1288.9467519771574,
+      "uncertaintyKgH": 343.99594505194216
+    },
+    {
+      "source": "IMEO",
+      "datetime": "2024-09-18T07:16:19.000Z",
+      "lat": 15.5637,
+      "lon": 45.798524,
+      "rateKgH": 835.7500663173311,
+      "uncertaintyKgH": 234.18728513401652
+    },
+    {
+      "source": "IMEO",
+      "datetime": "2024-09-23T07:16:21.000Z",
+      "lat": 15.5637,
+      "lon": 45.798524,
+      "rateKgH": 8219.714796180824,
+      "uncertaintyKgH": 3018.381232240628
+    },
+    {
+      "source": "IMEO",
+      "datetime": "2024-10-03T07:17:31.000Z",
+      "lat": 15.5637,
+      "lon": 45.798524,
+      "rateKgH": 1635.252958375748,
+      "uncertaintyKgH": 570.0441274451226
+    },
+    {
+      "source": "IMEO",
+      "datetime": "2024-10-08T07:17:19.000Z",
+      "lat": 15.5637,
+      "lon": 45.798524,
+      "rateKgH": 2043.2287875425025,
+      "uncertaintyKgH": 654.811714767618
+    },
+    {
+      "source": "IMEO",
+      "datetime": "2024-10-23T07:19:51.000Z",
+      "lat": 15.5637,
+      "lon": 45.798524,
+      "rateKgH": 4352.074826819494,
+      "uncertaintyKgH": 1642.541723782191
+    },
+    {
+      "source": "IMEO",
+      "datetime": "2024-10-28T07:19:19.000Z",
+      "lat": 15.5637,
+      "lon": 45.798524,
+      "rateKgH": 873.6465631965674,
+      "uncertaintyKgH": 336.13378104859936
+    },
+    {
+      "source": "IMEO",
+      "datetime": "2024-11-02T07:20:41.000Z",
+      "lat": 15.5637,
+      "lon": 45.798524,
+      "rateKgH": 7051.523046456666,
+      "uncertaintyKgH": 2359.776125244793
+    },
+    {
+      "source": "IMEO",
+      "datetime": "2024-11-12T07:21:41.000Z",
+      "lat": 15.5637,
+      "lon": 45.798524,
+      "rateKgH": 1469.19750313343,
+      "uncertaintyKgH": 442.78535819761737
+    },
+    {
+      "source": "IMEO",
+      "datetime": "2024-11-17T07:21:09.000Z",
+      "lat": 15.5637,
+      "lon": 45.798524,
+      "rateKgH": 3630.3323774845294,
+      "uncertaintyKgH": 1012.161471917932
+    },
+    {
+      "source": "IMEO",
+      "datetime": "2024-11-27T07:21:49.000Z",
+      "lat": 15.5637,
+      "lon": 45.798524,
+      "rateKgH": 569.2291639885543,
+      "uncertaintyKgH": 72.30344278463274
+    }
+  ]
+}

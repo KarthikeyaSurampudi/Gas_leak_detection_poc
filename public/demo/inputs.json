@@ -1,0 +1,121 @@
+{
+  "modelVersion": "MARSS2L_20250326-onnx17",
+  "sites": {
+    "yemen-y-1": [
+      {
+        "sceneId": "S2A_MSIL1C_20240107T072301_N0510_R006_T38PNC_20240107T080811",
+        "kind": "weak",
+        "bytes": 534851
+      },
+      {
+        "sceneId": "S2A_MSIL1C_20240226T071851_N0510_R006_T38PNC_20240226T091145",
+        "kind": "miss",
+        "bytes": 515946
+      },
+      {
+        "sceneId": "S2B_MSIL1C_20240312T071659_N0510_R006_T38PNC_20240312T091914",
+        "kind": "strong",
+        "bytes": 512535
+      },
+      {
+        "sceneId": "S2B_MSIL1C_20240421T071619_N0510_R006_T38PNC_20240421T090920",
+        "kind": "none",
+        "bytes": 544429
+      },
+      {
+        "sceneId": "S2B_MSIL1C_20240809T071619_N0511_R006_T38PNC_20240809T095338",
+        "kind": "gated",
+        "bytes": 522592
+      },
+      {
+        "sceneId": "S2B_MSIL1C_20241018T071819_N0511_R006_T38PNC_20241018T090638",
+        "kind": "false-alarm",
+        "bytes": 527506
+      },
+      {
+        "sceneId": "S2A_MSIL1C_20241102T072041_N0511_R006_T38PNC_20241102T104116",
+        "kind": "strong",
+        "bytes": 531487
+      },
+      {
+        "sceneId": "S2B_MSIL1C_20241227T072229_N0511_R006_T38PNC_20241227T090233",
+        "kind": "none",
+        "bytes": 539578
+      }
+    ],
+    "algeria-p2": [
+      {
+        "sceneId": "S2A_MSIL1C_20240706T100601_N0510_R022_T31SGR_20240706T134953",
+        "kind": "strong",
+        "bytes": 469684
+      },
+      {
+        "sceneId": "S2A_MSIL1C_20240716T100601_N0510_R022_T31SGR_20240716T135119",
+        "kind": "gated",
+        "bytes": 469710
+      },
+      {
+        "sceneId": "S2B_MSIL1C_20240721T100559_N0510_R022_T31SGR_20240721T121133",
+        "kind": "weak",
+        "bytes": 482612
+      },
+      {
+        "sceneId": "S2A_MSIL1C_20240808T102021_N0511_R065_T31SGR_20240808T154238",
+        "kind": "strong",
+        "bytes": 498972
+      },
+      {
+        "sceneId": "S2B_MSIL1C_20241002T101749_N0511_R065_T31SGR_20241002T153923",
+        "kind": "false-alarm",
+        "bytes": 512150
+      },
+      {
+        "sceneId": "S2A_MSIL1C_20241017T102021_N0511_R065_T31SGR_20241017T122244",
+        "kind": "none",
+        "bytes": 518414
+      },
+      {
+        "sceneId": "S2A_MSIL1C_20241206T102411_N0511_R065_T31SGR_20241206T122146",
+        "kind": "none",
+        "bytes": 539776
+      }
+    ],
+    "turkmenistan-t-7": [
+      {
+        "sceneId": "S2B_MSIL1C_20240401T071619_N0510_R006_T39SYD_20240401T090629",
+        "kind": "strong",
+        "bytes": 560019
+      },
+      {
+        "sceneId": "S2B_MSIL1C_20240418T070619_N0510_R106_T39SYD_20240418T085846",
+        "kind": "miss",
+        "bytes": 539391
+      },
+      {
+        "sceneId": "S2B_MSIL1C_20240421T071619_N0510_R006_T39SYD_20240421T075423",
+        "kind": "weak",
+        "bytes": 546228
+      },
+      {
+        "sceneId": "S2B_MSIL1C_20240617T070629_N0510_R106_T39SYD_20240617T085624",
+        "kind": "strong",
+        "bytes": 536808
+      },
+      {
+        "sceneId": "S2A_MSIL1C_20240712T070621_N0510_R106_T39SYD_20240712T090746",
+        "kind": "gated",
+        "bytes": 523796
+      },
+      {
+        "sceneId": "S2B_MSIL1C_20240829T071619_N0511_R006_T39SYD_20240829T093939",
+        "kind": "false-alarm",
+        "bytes": 543035
+      },
+      {
+        "sceneId": "S2A_MSIL1C_20240831T070621_N0511_R106_T39SYD_20240831T093943",
+        "kind": "none",
+        "bytes": 546705
+      }
+    ]
+  }
+}

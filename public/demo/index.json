@@ -1,0 +1,34 @@
+{
+  "sites": [
+    {
+      "slug": "algeria-p2",
+      "title": "Algeria – oil & gas site P2",
+      "blurb": "Persistent emitter through the second half of 2024 that stops in late October.",
+      "lat": 31.777889,
+      "lon": 5.995059,
+      "from": "2024-07-01",
+      "to": "2024-12-31",
+      "nScenes": 63
+    },
+    {
+      "slug": "turkmenistan-t-7",
+      "title": "Turkmenistan – oil & gas site T_7",
+      "blurb": "Large persistent emissions in spring and summer 2024; no plumes after August.",
+      "lat": 39.4616,
+      "lon": 53.77502,
+      "from": "2024-04-01",
+      "to": "2024-12-31",
+      "nScenes": 65
+    },
+    {
+      "slug": "yemen-y-1",
+      "title": "Yemen – oil & gas site Y_1",
+      "blurb": "A leak appears in early January 2024, continues intermittently for most of the year, then stops in December.",
+      "lat": 15.5637,
+      "lon": 45.798524,
+      "from": "2024-01-01",
+      "to": "2024-12-31",
+      "nScenes": 55
+    }
+  ]
+}
