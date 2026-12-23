@@ -5,6 +5,11 @@ const nextConfig: NextConfig = {
   devIndicators: false,
   cacheComponents: true,
   partialPrefetching: true,
+  // lib/server/opendata/jp2.ts reads the JPEG 2000 decoder from disk at runtime, which the build
+  // cannot see. Without this the file is missing on hosts that only ship traced files (Vercel).
+  outputFileTracingIncludes: {
+    "/api/tile": ["./node_modules/@cornerstonejs/codec-openjpeg/dist/openjpegwasm_decode.wasm"],
+  },
   // Static files in public/ default to max-age=0 (revalidated on every visit). Let the browser keep
   // the heavy ones. "private" because everything sits behind the password gate: shared caches/CDNs
   // must not serve it to anyone else.
