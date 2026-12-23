@@ -180,7 +180,7 @@ function Slider(props: {
 }) {
   return (
     <label className="block space-y-0.5">
-      <span className="text-neutral-600">
+      <span className="text-(--muted)">
         {props.label}: <b>{props.value}</b>
       </span>
       <input
@@ -341,7 +341,7 @@ function ValidationView() {
         <div className="h-[260px] w-full max-w-[300px]">
           <ResponsiveContainer>
             <ScatterChart margin={{ top: 8, right: 8, bottom: 16, left: 8 }}>
-              <CartesianGrid stroke="#eee" />
+              <CartesianGrid stroke="#dfeaee" />
               <XAxis
                 dataKey="x"
                 type="number"
@@ -382,7 +382,7 @@ function ValidationView() {
                 stroke="#999"
                 strokeDasharray="4 2"
               />
-              <Scatter data={pts} fill="#167968" isAnimationActive={false} />
+              <Scatter data={pts} fill="#007a96" isAnimationActive={false} />
             </ScatterChart>
           </ResponsiveContainer>
         </div>
@@ -401,7 +401,7 @@ function ValidationView() {
               {m.pairs.map((p, i) => (
                 <tr
                   key={i}
-                  className="cursor-pointer border-t border-neutral-100 hover:bg-neutral-50"
+                  className="cursor-pointer border-t border-(--line) hover:bg-(--subtle)"
                   onClick={() => a.select(p.ours.sceneId)}
                 >
                   <td>

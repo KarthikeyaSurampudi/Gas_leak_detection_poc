@@ -321,7 +321,9 @@ function Progress({
   const scene = current && records.find((r) => r.meta.sceneId === current.id);
   const stage =
     m.phase === "downloading"
-      ? "Downloading the model"
+      ? m.total > 0
+        ? "Downloading the model"
+        : "Loading the model" // from this browser's own copy, or the download has not started
       : m.phase === "starting"
         ? m.fallbackReason
           ? "GPU not usable, starting on the CPU"

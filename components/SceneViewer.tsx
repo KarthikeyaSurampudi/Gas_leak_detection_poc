@@ -173,7 +173,7 @@ export function SceneViewer() {
                 )
               </span>
             ) : d.excludedReason === "cloud" || d.excludedReason === "no-reference" ? (
-              <span className="text-neutral-500">
+              <span className="text-(--muted)">
                 <Term k="excluded">Excluded</Term>:{" "}
                 {d.excludedReason === "cloud" ? "clouds" : "no reference scene"}
               </span>
@@ -184,7 +184,7 @@ export function SceneViewer() {
               </span>
             )}
           </p>
-          <p className="text-neutral-600">
+          <p className="text-(--muted)">
             Detector:{" "}
             <Term k={d.detector === "mbmp" ? "mbmp" : "marss2l"}>
               {d.detector === "mbmp" ? "MBMP" : "MARS-S2L"}
@@ -192,22 +192,22 @@ export function SceneViewer() {
             · <Term k="confidence">confidence</Term> {d.confidence.toFixed(2)}
           </p>
           {d.areaM2 !== undefined && (
-            <p className="text-neutral-600">
+            <p className="text-(--muted)">
               Area {(d.areaM2 / 1e4).toFixed(1)} ha · <Term k="ime">IME</Term>{" "}
               {Math.round(d.imeKg ?? 0)} kg
             </p>
           )}
-          <p className="text-neutral-600">
+          <p className="text-(--muted)">
             <Term k="wind">Wind</Term> {m.wind.speed.toFixed(1)} m/s from{" "}
             {Math.round(m.wind.direction)}° (<Term k="windSource">{m.wind.source}</Term>)
           </p>
-          <p className="text-neutral-600">
+          <p className="text-(--muted)">
             <Term k="spacecraft">{m.spacecraft}</Term> · <Term k="sza">SZA</Term> {m.sza.toFixed(1)}
             ° · <Term k="cloud">cloud</Term> {m.cloudPct}%
           </p>
           {sel.detail.components &&
             sel.detail.components.some((c) => !c.passed && c.npix >= 20) && (
-              <p className="text-neutral-500">
+              <p className="text-(--muted)">
                 <Term k="gate">Rejected candidates</Term>:{" "}
                 {sel.detail.components
                   .filter((c) => !c.passed && c.npix >= 20)

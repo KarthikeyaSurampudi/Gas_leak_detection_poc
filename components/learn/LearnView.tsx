@@ -300,7 +300,7 @@ function buildSteps({ record, label }: Loaded): Step[] {
           alt="Natural-colour satellite image of the site. No plume is visible."
         />
       ),
-      legend: "Green dot: the site. 2 × 2 km, north up, contrast enhanced.",
+      legend: "Blue dot: the site. 2 × 2 km, north up, contrast enhanced.",
       value: longDate(m.datetime),
       caption: `Sentinel-${m.spacecraft.slice(1)}, 786 km above the ground`,
       body: (

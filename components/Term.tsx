@@ -105,7 +105,7 @@ export function Term({ k, children }: { k: GlossaryKey; children: ReactNode }) {
           <span
             id={id}
             role="tooltip"
-            className="pointer-events-none fixed z-[1000] rounded bg-neutral-900 px-2.5 py-1.5 text-[11px] leading-snug font-normal text-white normal-case shadow-lg"
+            className="pointer-events-none fixed z-[1000] rounded bg-(--night) px-2.5 py-1.5 text-[11px] leading-snug font-normal text-white normal-case shadow-lg"
             style={{
               left: pos.left,
               top: pos.top,

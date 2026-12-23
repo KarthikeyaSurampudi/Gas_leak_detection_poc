@@ -188,7 +188,7 @@ export default function ExploreMap({
             type="circle"
             filter={["has", "point_count"]}
             paint={{
-              "circle-color": "#1b2722",
+              "circle-color": "#081d22",
               "circle-opacity": 0.88,
               "circle-radius": [
                 "interpolate",
@@ -224,7 +224,7 @@ export default function ExploreMap({
             paint={{
               "circle-color": colorBy("r"),
               "circle-radius": ["step", ["get", "r"], 4.5, 100, 5.5, 1000, 7, 10000, 9],
-              "circle-stroke-color": "#16201b",
+              "circle-stroke-color": "#081d22",
               "circle-stroke-width": 1,
             }}
           />

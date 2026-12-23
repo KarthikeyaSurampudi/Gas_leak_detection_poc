@@ -47,7 +47,7 @@ is this site leaking?"
 
 **Expect:** 63 scenes, 31 detections (49%), median 2.05 t/h. On 30 August: 4.83 t/h (range 2.95 to 6.72).
 
-**Say:** "Each dot is one satellite pass. Yellow is the plume the model found. We always show a range,
+**Say:** "Each mark is one satellite pass. The blue dots are plumes the model found. We always show a range,
 because wind is uncertain. The site emits steadily through the summer and then largely stops in late
 October."
 

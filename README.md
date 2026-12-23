@@ -55,6 +55,11 @@ or a commercial instance, or set `GEOCODER_DISABLED=1`.
 
 The URL holds the site, date range and selected scene, so any view can be shared as a link.
 
+## Look and feel
+
+The interface follows soothsayeranalytics.com: colours are variables at the top of `app/globals.css`, large
+headings use General Sans (`app/fonts/`), text uses Inter Tight, the logo is `public/brand/soothsayer-logo.webp`.
+
 ## Demo data
 
 `public/demo/` (~42 MB) is generated from MARS-S2L test tiles, so the demo works without Earth

@@ -20,13 +20,13 @@ export function ProgressBar() {
         : `${status.done} / ${status.total} scenes`));
   return (
     <div className="analysis-progress space-y-1 text-xs" role="status">
-      <div className="h-1.5 overflow-hidden rounded bg-neutral-200">
+      <div className="h-1.5 overflow-hidden rounded bg-(--line)">
         <div
-          className={`h-full ${failed ? "bg-red-700" : "bg-teal-700"} transition-all`}
+          className={`h-full ${failed ? "bg-red-700" : "bg-(--brand)"} transition-all`}
           style={{ width: `${pct}%` }}
         />
       </div>
-      <p className={failed ? "text-red-800" : "text-neutral-600"}>
+      <p className={failed ? "text-red-800" : "text-(--muted)"}>
         {text.charAt(0).toUpperCase() + text.slice(1)}
       </p>
     </div>

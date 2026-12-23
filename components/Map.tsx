@@ -25,7 +25,7 @@ import { useRemountKey } from "./useRemountKey";
 import { useSelected } from "./useSelected";
 
 const CATALOG_COLORS: Record<string, string> = {
-  EMIT: "#22d3ee",
+  EMIT: "#c4a6ff",
   CarbonMapper: "#f97316",
   IMEO: "#a3e635",
 };

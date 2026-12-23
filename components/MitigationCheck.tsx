@@ -7,7 +7,7 @@ import { Term } from "./Term";
 
 const COLORS = {
   reduced: "text-green-700",
-  "no change": "text-neutral-700",
+  "no change": "text-(--ink)",
   increased: "text-red-700",
   "insufficient data": "text-[color:var(--muted)]",
 };
@@ -41,7 +41,7 @@ export function MitigationCheck({
           aria-label="Intervention date"
           value={date ?? ""}
           onChange={(e) => onDate(e.target.value || null)}
-          className="rounded border border-neutral-300 px-1"
+          className="rounded border border-(--line) px-1"
         />
         {date && (
           <button className="text-button" onClick={() => onDate(null)}>
@@ -58,8 +58,8 @@ export function MitigationCheck({
           <p>
             Verdict: <span className={`font-semibold ${COLORS[r.verdict]}`}>{r.verdict}</span>
           </p>
-          <p className="text-neutral-600">Before: {fmt(r.before)}</p>
-          <p className="text-neutral-600">After: {fmt(r.after)}</p>
+          <p className="text-(--muted)">Before: {fmt(r.before)}</p>
+          <p className="text-(--muted)">After: {fmt(r.after)}</p>
           {r.verdict === "insufficient data" && (
             <p className="text-[color:var(--muted)]">Needs ≥ 3 clear scenes on each side.</p>
           )}

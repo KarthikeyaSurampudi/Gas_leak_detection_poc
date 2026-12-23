@@ -63,8 +63,8 @@
 .report-header h1 {
   margin: 2px 0 14px;
   font-size: 29px;
-  font-weight: 700;
-  letter-spacing: -0.04em;
+  font-weight: 600;
+  letter-spacing: -0.02em;
   line-height: 1.15;
 }
 .report-header dl {
@@ -188,23 +188,23 @@
   width: 11px;
 }
 .tl-grid {
-  stroke: #e4e8e2;
+  stroke: #dfeaee;
 }
 .tl-axis {
-  stroke: #9aa79f;
+  stroke: #8fa6af;
 }
 .tl-hit {
-  fill: #167968;
+  fill: #007a96;
   stroke: #fff;
   stroke-width: 1;
 }
 .tl-err {
-  stroke: #167968;
+  stroke: #007a96;
   stroke-width: 1.4;
   opacity: 0.6;
 }
 .tl-over {
-  fill: #167968;
+  fill: #007a96;
 }
 .tl-cat {
   fill: none;
@@ -217,12 +217,12 @@
   stroke-width: 1.2;
 }
 .tl-clear {
-  stroke: #7d8a82;
+  stroke: #6f8791;
   stroke-width: 1.4;
 }
 .tl-excluded {
   fill: none;
-  stroke: #9aa79f;
+  stroke: #8fa6af;
 }
 .tl-marker {
   stroke: var(--ink);
@@ -235,7 +235,10 @@
     overflow-x: auto;
   }
   .report-toolbar {
-    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+  .report-toolbar p {
+    display: none;
   }
   .report-header dl,
   .report-scene {
@@ -249,9 +252,9 @@
     margin: 12mm 15mm 14mm;
     @bottom-right {
       content: "Page " counter(page) " of " counter(pages);
-      color: #59675f;
+      color: #4a626d;
       font:
-        8pt "Inter Variable",
+        8pt "Inter Tight Variable",
         Inter,
         sans-serif;
     }

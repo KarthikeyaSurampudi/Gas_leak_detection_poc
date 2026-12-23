@@ -41,7 +41,7 @@ export const SITES: DemoSiteConfig[] = [
   {
     slug: "yemen-y-1",
     locationName: "Y_1",
-    title: "Yemen – oil & gas site Y_1",
+    title: "Yemen – oil & gas site Y-1",
     from: "2024-01-01",
     to: "2024-12-31",
     blurb:
@@ -58,7 +58,7 @@ export const SITES: DemoSiteConfig[] = [
   {
     slug: "turkmenistan-t-7",
     locationName: "T_7",
-    title: "Turkmenistan – oil & gas site T_7",
+    title: "Turkmenistan – oil & gas site T-7",
     from: "2024-04-01",
     to: "2024-12-31",
     blurb: "Large persistent emissions in spring and summer 2024; no plumes after August.",

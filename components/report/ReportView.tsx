@@ -147,7 +147,7 @@ function ReportDocument({ name, partial }: { name: string; partial: boolean }) {
   return (
     <article className="report-sheet">
       <header className="report-header">
-        <p className="report-kind">Methane site report</p>
+        <p className="report-kind">Soothsayer Analytics · Methane site report</p>
         <h1>{name}</h1>
         <dl>
           <Fact k="Location">{coord(site.lat, site.lon)}</Fact>
@@ -505,7 +505,7 @@ function SceneSection({
             alt={mask ? "Satellite image with the detected plume in yellow" : "Satellite image"}
           />
           <figcaption>
-            Natural colour, enhanced{mask ? ", plume in yellow" : ""}. Green dot: site. Arrow: where
+            Natural colour, enhanced{mask ? ", plume in yellow" : ""}. Blue dot: site. Arrow: where
             the wind blows to.
           </figcaption>
         </figure>

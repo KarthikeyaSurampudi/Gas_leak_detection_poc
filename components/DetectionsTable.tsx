@@ -71,7 +71,7 @@ export function DetectionsTable({
               key={d.sceneId}
               onClick={() => onSelect(d.sceneId)}
               data-selected={d.sceneId === selectedId || undefined}
-              className="cursor-pointer border-t border-neutral-100 hover:bg-neutral-50"
+              className="cursor-pointer border-t border-(--line) hover:bg-(--subtle)"
             >
               <td className="py-1 pr-2 whitespace-nowrap">
                 <button
@@ -115,7 +115,7 @@ export function DetectionsTable({
                   </span>
                 ) : (
                   <a
-                    className="text-blue-700 hover:underline"
+                    className="text-(--accent) hover:underline"
                     target="_blank"
                     rel="noreferrer"
                     onClick={(e) => e.stopPropagation()}

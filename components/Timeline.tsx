@@ -33,11 +33,11 @@ const fmtMonth = (t: number) =>
 const tph = (kgH: number) => `${(kgH / 1000).toFixed(2)} t/h`;
 
 // Filled marks are ours, outlined marks come from catalogues.
-const OURS = "#167968";
+const OURS = "#007a96";
 const OTHER = "#b45309";
 const NEUTRAL = "#6b7780";
 const CATALOG: Record<CatalogSource, { color: string; name: string }> = {
-  EMIT: { color: "#0e7490", name: "EMIT" },
+  EMIT: { color: "#7c3aed", name: "EMIT" },
   CarbonMapper: { color: "#c2410c", name: "Carbon Mapper" },
   IMEO: { color: "#4d7c0f", name: "IMEO label" },
 };
@@ -58,7 +58,7 @@ const cross = ({ cx = 6, cy = 6 }: MarkProps) => (
   />
 );
 const triangle = ({ cx = 6, cy = 6 }: MarkProps) => (
-  <path d={`M${cx} ${cy - 4.5}l4.5 8h-9z`} fill="#fdfdfa" stroke={NEUTRAL} strokeWidth={1.2} />
+  <path d={`M${cx} ${cy - 4.5}l4.5 8h-9z`} fill="#ffffff" stroke={NEUTRAL} strokeWidth={1.2} />
 );
 const square = (color: string) =>
   function Square({ cx = 6, cy = 6 }: MarkProps) {
@@ -80,7 +80,7 @@ const CATALOG_SHAPES = {
   IMEO: square(CATALOG.IMEO.color),
 };
 const ring = ({ cx = 0, cy = 0 }: MarkProps) => (
-  <circle cx={cx} cy={cy} r={9} fill="none" stroke="#1e2c26" strokeWidth={2} />
+  <circle cx={cx} cy={cy} r={9} fill="none" stroke="#0c2631" strokeWidth={2} />
 );
 
 /**
@@ -197,7 +197,7 @@ export function Timeline({
       </div>
       <ResponsiveContainer width="100%" height={height}>
         <ScatterChart margin={{ top: 8, right: 18, bottom: 2, left: 6 }}>
-          <CartesianGrid vertical={false} stroke="#e4e8e2" />
+          <CartesianGrid vertical={false} stroke="#dfeaee" />
           <XAxis
             dataKey="t"
             type="number"
@@ -207,7 +207,7 @@ export function Timeline({
             tickLine={false}
             axisLine={false}
             fontSize={11}
-            tick={{ fill: "#59675f" }}
+            tick={{ fill: "#4a626d" }}
           />
           <YAxis
             dataKey="y"
@@ -223,13 +223,13 @@ export function Timeline({
             width={56}
             tickLine={false}
             axisLine={false}
-            tick={{ fill: "#59675f" }}
+            tick={{ fill: "#4a626d" }}
             label={{
               value: "t/h",
               angle: -90,
               position: "insideLeft",
               fontSize: 11,
-              fill: "#59675f",
+              fill: "#4a626d",
             }}
           />
           <Tooltip
@@ -245,7 +245,7 @@ export function Timeline({
               );
             }}
           />
-          {selected && <ReferenceLine x={selected.t} stroke="#1e2c26" strokeDasharray="4 2" />}
+          {selected && <ReferenceLine x={selected.t} stroke="#0c2631" strokeDasharray="4 2" />}
           {marker && (
             <ReferenceLine
               x={new Date(marker).getTime()}

@@ -188,7 +188,7 @@ importers:
       '@cornerstonejs/codec-openjpeg':
         specifier: 1.3.6
         version: 1.3.6
-      '@fontsource-variable/inter':
+      '@fontsource-variable/inter-tight':
         specifier: ^5.3.1
         version: 5.3.1
       '@google/earthengine':
@@ -573,8 +573,8 @@ packages:
   '@floating-ui/utils@0.2.12':
     resolution: {integrity: sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww==}
 
-  '@fontsource-variable/inter@5.3.1':
-    resolution: {integrity: sha512-McJ04rv2/XRd98ijTMKdCTKTDn3DLEiKQ3ZwZ2/DZ+SZPLDVyBkmECYEOV322SwIljiiUzis+IZ6NxZ7+bUPQQ==}
+  '@fontsource-variable/inter-tight@5.3.1':
+    resolution: {integrity: sha512-+MF6IfFFDb20tp/oy9Cux6tGv363Li5ctAYrEuSiJHvyTDF18fWzBKRDBfCpo1XYe9qYo3KA3zjJT0q6xP5X9g==}
 
   '@google/earthengine@1.7.56':
     resolution: {integrity: sha512-CcUsLjT4VJqnvChjMsJaQdhMcvBw47bFP1oqSe5gDBN38Wdc6FHaVBzMiXlFbuRtqYVV453NSE1dHJNf10WAQw==}
@@ -3983,7 +3983,7 @@ snapshots:
 
   '@floating-ui/utils@0.2.12': {}
 
-  '@fontsource-variable/inter@5.3.1': {}
+  '@fontsource-variable/inter-tight@5.3.1': {}
 
   '@google/earthengine@1.7.56':
     dependencies:

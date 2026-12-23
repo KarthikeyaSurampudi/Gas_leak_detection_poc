@@ -1,6 +1,7 @@
 "use client";
 
-import { Activity, BookOpen, Compass, FlaskConical, Orbit, Satellite } from "lucide-react";
+import { Activity, BookOpen, Compass, FlaskConical, Satellite } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
@@ -16,9 +17,14 @@ export function WorkspaceHeader() {
   return (
     <header className="workspace-header">
       <Link className="wordmark" href="/">
-        <span className="brand-icon">
-          <Orbit size={21} aria-hidden />
-        </span>
+        <Image
+          src="/brand/soothsayer-logo.webp"
+          alt="Soothsayer Analytics"
+          width={660}
+          height={178}
+          loading="eager"
+          unoptimized
+        />
         <span>
           Methane Monitor <small>POC</small>
         </span>
